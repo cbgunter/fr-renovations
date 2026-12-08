@@ -128,7 +128,7 @@ export class FrRenovationsStack extends cdk.Stack {
 
     const api = new lambda.Function(this, 'Api', {
       functionName: 'fr-api',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       architecture: lambda.Architecture.ARM_64,
       handler: 'index.handler',
       code: lambda.Code.fromAsset(path.join(here, '../../backend/dist')),
